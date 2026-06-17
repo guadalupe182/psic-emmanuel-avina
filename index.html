@@ -3,102 +3,660 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-    <title>Emmanuel Ávina | Psicólogo - Terapia online y presencial</title>
-    <meta name="description" content="Psicólogo profesional. Terapia para ansiedad, depresión, estrés y crecimiento personal. Agenda tu cita por WhatsApp.">
-    <meta name="keywords" content="psicólogo, terapia, ansiedad, depresión, salud mental, citas por WhatsApp, Emmanuel Ávina">
-    <meta name="author" content="Emmanuel Ávina">
+    <title>Emmanuel Aviña | Psicólogo</title>
+    <meta name="description" content="Acompañamiento emocional para tu bienestar psicológico. Consultas y servicios psicológicos para adolescentes y adultos.">
+    <meta name="keywords" content="psicólogo, psicología, consultas psicológicas, acompañamiento emocional, bienestar psicológico, adolescentes, adultos, problemas de pareja">
+    <meta name="author" content="Emmanuel Aviña">
     <meta name="robots" content="index, follow">
-    <meta property="og:title" content="Emmanuel Ávina - Psicólogo">
-    <meta property="og:description" content="Acompañamiento psicológico profesional. Da el primer paso hoy.">
+    
+    <meta property="og:title" content="Emmanuel Aviña | Psicólogo">
+    <meta property="og:description" content="Acompañamiento emocional para tu bienestar psicológico.">
     <meta property="og:type" content="website">
+    
     <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧠</text></svg>">
+    
     <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f5f5f5; color: #1a1a1a; line-height: 1.6; }
-        html { scroll-behavior: smooth; }
-        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
-        header { background-color: #ffffff; box-shadow: 0 2px 10px rgba(0,0,0,0.05); position: fixed; width: 100%; top: 0; z-index: 1000; }
-        nav { display: flex; justify-content: space-between; align-items: center; padding: 1rem 2rem; max-width: 1200px; margin: 0 auto; }
-        .logo { font-size: 1.5rem; font-weight: 700; color: #4a6fa5; letter-spacing: -0.5px; }
-        .logo span { font-weight: 400; color: #6c8fb3; font-size: 0.9rem; }
-        .nav-links { display: flex; gap: 2rem; }
-        .nav-links a { text-decoration: none; color: #1a1a1a; font-weight: 500; transition: color 0.3s; }
-        .nav-links a:hover { color: #4a6fa5; }
-        .menu-toggle { display: none; font-size: 1.8rem; cursor: pointer; color: #4a6fa5; }
-        .hero { background: linear-gradient(135deg, #4a6fa5 0%, #6c8fb3 100%); color: white; text-align: center; padding: 120px 20px 80px; margin-top: 60px; }
-        .hero h1 { font-size: 3rem; margin-bottom: 1rem; font-weight: 700; }
-        .hero p { font-size: 1.2rem; margin-bottom: 2rem; opacity: 0.95; }
-        .btn-whatsapp { background-color: #25D366; color: white; padding: 1rem 2rem; border: none; border-radius: 50px; font-size: 1.1rem; font-weight: 600; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 10px; transition: all 0.3s; box-shadow: 0 4px 12px rgba(37,211,102,0.3); }
-        .btn-whatsapp:hover { background-color: #128C7E; transform: translateY(-2px); box-shadow: 0 6px 16px rgba(37,211,102,0.4); }
-        .btn-secondary { background-color: transparent; border: 2px solid white; color: white; padding: 0.8rem 1.8rem; border-radius: 50px; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; transition: all 0.3s; margin-left: 1rem; }
-        .btn-secondary:hover { background-color: white; color: #4a6fa5; }
-        .servicios { padding: 5rem 0; background-color: #ffffff; }
-        .servicios h2 { text-align: center; font-size: 2.5rem; margin-bottom: 3rem; color: #4a6fa5; }
-        .servicios-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
-        .servicio-card { text-align: center; padding: 2rem; background-color: #f8f9fa; border-radius: 16px; transition: all 0.3s; border: 1px solid #e9ecef; }
-        .servicio-card:hover { transform: translateY(-5px); box-shadow: 0 8px 24px rgba(0,0,0,0.1); }
-        .servicio-card .icon { font-size: 3rem; margin-bottom: 1rem; }
-        .servicio-card h3 { margin: 1rem 0; color: #4a6fa5; }
-        .about { background-color: #e9ecef; padding: 5rem 0; }
-        .about-content { max-width: 800px; margin: 0 auto; text-align: center; }
-        .about h2 { font-size: 2.5rem; margin-bottom: 2rem; color: #4a6fa5; }
-        .testimonios { background-color: #ffffff; padding: 5rem 0; }
-        .testimonios h2 { text-align: center; font-size: 2.5rem; margin-bottom: 3rem; color: #4a6fa5; }
-        .testimonio-card { max-width: 600px; margin: 0 auto; background-color: #f8f9fa; padding: 2rem; border-radius: 16px; text-align: center; border: 1px solid #e9ecef; }
-        .testimonio-card p { font-style: italic; font-size: 1.1rem; margin-bottom: 1rem; }
-        .testimonio-card .author { font-weight: 600; color: #4a6fa5; }
-        .contacto { padding: 5rem 0; background-color: #e9ecef; }
-        .contacto h2 { text-align: center; font-size: 2.5rem; margin-bottom: 3rem; color: #4a6fa5; }
-        .contacto-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; max-width: 1000px; margin: 0 auto; }
-        .form-group { margin-bottom: 1.5rem; }
-        .form-group label { display: block; margin-bottom: 0.5rem; font-weight: 500; }
-        .form-group input, .form-group textarea { width: 100%; padding: 0.8rem; border: 1px solid #ccc; border-radius: 8px; font-family: inherit; font-size: 1rem; transition: border-color 0.3s; }
-        .form-group input:focus, .form-group textarea:focus { outline: none; border-color: #4a6fa5; }
-        .form-group textarea { height: 120px; resize: vertical; }
-        .btn-enviar { background-color: #4a6fa5; color: white; padding: 0.8rem 2rem; border: none; border-radius: 8px; cursor: pointer; font-size: 1rem; font-weight: 600; transition: background-color 0.3s; }
-        .btn-enviar:hover { background-color: #3a5a8c; }
-        .btn-enviar:disabled { background-color: #95b8c9; cursor: not-allowed; }
-        .social-links { display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 2rem; }
-        .social-link { display: inline-flex; align-items: center; gap: 0.5rem; text-decoration: none; color: #1a1a1a; padding: 0.6rem 1.2rem; background-color: white; border-radius: 50px; transition: all 0.3s; border: 1px solid #dee2e6; }
-        .social-link:hover { background-color: #4a6fa5; color: white; border-color: #4a6fa5; }
-        .contacto-info p { margin: 1rem 0; font-size: 1rem; }
-        .contacto-info a { color: #4a6fa5; text-decoration: none; }
-        .contacto-info a:hover { text-decoration: underline; }
-        .fs-message { padding: 1rem; border-radius: 8px; margin-bottom: 1rem; text-align: center; }
-        .fs-success { background-color: #d4edda; color: #155724; border: 1px solid #c3e6cb; }
-        .fs-error { background-color: #f8d7da; color: #721c24; border: 1px solid #f5c6cb; }
-        footer { background-color: #1a1a1a; color: #ccc; text-align: center; padding: 2rem; font-size: 0.9rem; }
-        footer p { margin: 0.5rem 0; }
-        @media (max-width: 768px) { .menu-toggle { display: block; } .nav-links { display: none; flex-direction: column; gap: 1rem; background-color: white; position: absolute; top: 70px; left: 0; right: 0; padding: 1.5rem; box-shadow: 0 4px 6px rgba(0,0,0,0.1); } .nav-links.active { display: flex; } .hero h1 { font-size: 2rem; } .hero p { font-size: 1rem; } .contacto-grid { grid-template-columns: 1fr; } .btn-secondary { margin-left: 0; margin-top: 1rem; } .hero-buttons { display: flex; flex-direction: column; gap: 1rem; align-items: center; } }
-        @media (max-width: 480px) { .servicios-grid { grid-template-columns: 1fr; } .social-links { justify-content: center; } }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f5f5f5;
+            color: #1a1a1a;
+            line-height: 1.6;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            background-color: #ffffff;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #2c7da0;
+            letter-spacing: -0.5px;
+        }
+
+        .logo span {
+            font-weight: 400;
+            color: #61a5c2;
+            font-size: 0.9rem;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #1a1a1a;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #2c7da0;
+        }
+
+        .menu-toggle {
+            display: none;
+            font-size: 1.8rem;
+            cursor: pointer;
+            color: #2c7da0;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #2c7da0 0%, #61a5c2 100%);
+            color: white;
+            text-align: center;
+            padding: 120px 20px 80px;
+            margin-top: 60px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+
+        .btn-whatsapp {
+            background-color: #25D366;
+            color: white;
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            transition: all 0.3s;
+            box-shadow: 0 4px 12px rgba(37, 211, 102, 0.3);
+        }
+
+        .btn-whatsapp:hover {
+            background-color: #128C7E;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(37, 211, 102, 0.4);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            border: 2px solid white;
+            color: white;
+            padding: 0.8rem 1.8rem;
+            border-radius: 50px;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.3s;
+            margin-left: 1rem;
+        }
+
+        .btn-secondary:hover {
+            background-color: white;
+            color: #2c7da0;
+        }
+
+        .servicios {
+            padding: 5rem 0;
+            background-color: #ffffff;
+        }
+
+        .servicios h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: #2c7da0;
+        }
+
+        .servicios-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .servicio-card {
+            text-align: center;
+            padding: 2rem;
+            background-color: #f8f9fa;
+            border-radius: 16px;
+            transition: all 0.3s;
+            border: 1px solid #e9ecef;
+        }
+
+        .servicio-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+        }
+
+        .servicio-card .icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .servicio-card h3 {
+            margin: 1rem 0;
+            color: #2c7da0;
+        }
+
+        .about {
+            background-color: #e9ecef;
+            padding: 5rem 0;
+        }
+
+        .about-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .about h2 {
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            color: #2c7da0;
+        }
+
+        .testimonios {
+            background-color: #ffffff;
+            padding: 5rem 0;
+        }
+
+        .testimonios h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: #2c7da0;
+        }
+
+        .testimonio-card {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #f8f9fa;
+            padding: 2rem;
+            border-radius: 16px;
+            text-align: center;
+            border: 1px solid #e9ecef;
+        }
+
+        .testimonio-card p {
+            font-style: italic;
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+        }
+
+        .testimonio-card .author {
+            font-weight: 600;
+            color: #2c7da0;
+        }
+
+        .contacto {
+            padding: 5rem 0;
+            background-color: #e9ecef;
+        }
+
+        .contacto h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: #2c7da0;
+        }
+
+        .contacto-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.8rem;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #2c7da0;
+        }
+
+        .form-group textarea {
+            height: 120px;
+            resize: vertical;
+        }
+
+        .btn-enviar {
+            background-color: #2c7da0;
+            color: white;
+            padding: 0.8rem 2rem;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: 600;
+            transition: background-color 0.3s;
+        }
+
+        .btn-enviar:hover {
+            background-color: #1f5e7a;
+        }
+
+        .btn-enviar:disabled {
+            background-color: #95b8c9;
+            cursor: not-allowed;
+        }
+
+        .social-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .social-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            text-decoration: none;
+            color: #1a1a1a;
+            padding: 0.6rem 1.2rem;
+            background-color: white;
+            border-radius: 50px;
+            transition: all 0.3s;
+            border: 1px solid #dee2e6;
+        }
+
+        .social-link:hover {
+            background-color: #2c7da0;
+            color: white;
+            border-color: #2c7da0;
+        }
+
+        .contacto-info p {
+            margin: 1rem 0;
+            font-size: 1rem;
+        }
+
+        .contacto-info a {
+            color: #2c7da0;
+            text-decoration: none;
+        }
+
+        .contacto-info a:hover {
+            text-decoration: underline;
+        }
+
+        .fs-message {
+            padding: 1rem;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+
+        .fs-success {
+            background-color: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+
+        .fs-error {
+            background-color: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+
+        footer {
+            background-color: #1a1a1a;
+            color: #ccc;
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.9rem;
+        }
+
+        footer p {
+            margin: 0.5rem 0;
+        }
+
+        @media (max-width: 768px) {
+            .menu-toggle {
+                display: block;
+            }
+            
+            .nav-links {
+                display: none;
+                flex-direction: column;
+                gap: 1rem;
+                background-color: white;
+                position: absolute;
+                top: 70px;
+                left: 0;
+                right: 0;
+                padding: 1.5rem;
+                box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            }
+            
+            .nav-links.active {
+                display: flex;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .hero p {
+                font-size: 1rem;
+            }
+            
+            .contacto-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .btn-secondary {
+                margin-left: 0;
+                margin-top: 1rem;
+            }
+            
+            .hero-buttons {
+                display: flex;
+                flex-direction: column;
+                gap: 1rem;
+                align-items: center;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .servicios-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .social-links {
+                justify-content: center;
+            }
+        }
     </style>
 </head>
 <body>
-    <header><nav><div class="logo">Emmanuel Ávina <span>Psicólogo</span></div><div class="menu-toggle" onclick="toggleMenu()">☰</div><div class="nav-links" id="navLinks"><a href="#inicio">Inicio</a><a href="#servicios">Servicios</a><a href="#about">Sobre mí</a><a href="#contacto">Contacto</a></div></nav></header>
-    <section id="inicio" class="hero"><h1>🧠 Emmanuel Ávina</h1><p>Acompañamiento psicológico para tu bienestar emocional</p><div class="hero-buttons"><a href="https://wa.me/5213521459225?text=Hola%2C%20quiero%20agendar%20una%20cita" class="btn-whatsapp" target="_blank">📅 Agendar cita por WhatsApp</a><a href="#servicios" class="btn-secondary">Conocer servicios →</a></div></section>
-    <section id="servicios" class="servicios"><div class="container"><h2>📚 Terapias y servicios</h2><div class="servicios-grid"><div class="servicio-card"><div class="icon">😟</div><h3>Ansiedad y estrés</h3><p>Aprende a manejar la ansiedad, reducir el estrés y recuperar la calma en tu día a día.</p></div><div class="servicio-card"><div class="icon">💔</div><h3>Depresión</h3><p>Espacio seguro para entender y tratar la depresión, recuperando la motivación y el sentido.</p></div><div class="servicio-card"><div class="icon">🌱</div><h3>Crecimiento personal</h3><p>Terapia enfocada en autoconocimiento, autoestima y desarrollo de herramientas emocionales.</p></div><div class="servicio-card"><div class="icon">👥</div><h3>Duelo y pérdidas</h3><p>Acompañamiento en procesos de duelo, separaciones y cambios importantes en la vida.</p></div><div class="servicio-card"><div class="icon">💑</div><h3>Terapia de pareja</h3><p>Mejora la comunicación, resuelve conflictos y fortalece el vínculo de pareja.</p></div><div class="servicio-card"><div class="icon">🧒</div><h3>Adolescentes</h3><p>Apoyo psicológico para jóvenes: manejo de emociones, presión social y cambios vitales.</p></div></div></div></section>
-    <section id="about" class="about"><div class="container"><div class="about-content"><h2>Sobre Emmanuel Ávina</h2><p>Soy psicólogo con enfoque humanista y cognitivo-conductual. Mi compromiso es brindar un espacio de escucha activa, respeto y confidencialidad.</p><p style="margin-top:1rem;">Atiendo a adolescentes, adultos y parejas, de forma presencial y en línea. Creo firmemente que pedir ayuda es el primer paso hacia una vida más plena y equilibrada.</p></div></div></section>
-    <section class="testimonios"><div class="container"><h2>⭐ Testimonios</h2><div class="testimonio-card"><p>"Emmanuel me ayudó a salir de un momento muy oscuro. Su calidez y profesionalismo me dieron la confianza para seguir adelante."</p><div class="author">— Ana R. (Terapia en línea)</div></div></div></section>
-    <section id="contacto" class="contacto"><div class="container"><h2>📱 Contacto</h2><div id="formStatus"></div><div class="contacto-grid"><div><h3 style="margin-bottom:1rem;">Escríbeme un mensaje</h3><form id="contactForm" action="https://formsubmit.co/emanuelavina09@gmail.com" method="POST"><div class="form-group"><label for="nombre">Nombre completo</label><input type="text" id="nombre" name="nombre" required placeholder="Tu nombre"></div><div class="form-group"><label for="email">Correo electrónico</label><input type="email" id="email" name="email" required placeholder="tu@email.com"></div><div class="form-group"><label for="telefono">Teléfono (opcional)</label><input type="tel" id="telefono" name="telefono" placeholder="Tu número de contacto"></div><div class="form-group"><label for="mensaje">Mensaje</label><textarea id="mensaje" name="mensaje" required placeholder="¿En qué te puedo ayudar? Cuéntame brevemente..."></textarea></div><button type="submit" id="submitBtn" class="btn-enviar">Enviar mensaje</button></form></div><div class="contacto-info"><h3 style="margin-bottom:1rem;">Conéctate conmigo</h3><div class="social-links"><a href="https://www.instagram.com/elemmany_tlaltipaqueblm?igsh=MXB2djBobXJraTU4Nw==" class="social-link" target="_blank" rel="noopener noreferrer">📷 Instagram</a><a href="https://www.tiktok.com/@emmanuelterapisicologica?_r=1&_t=ZS-96jElhHOqAS" class="social-link" target="_blank" rel="noopener noreferrer">🎵 TikTok</a><a href="https://youtube.com/@emmanuelarteypsicologiama?si=3PC23s02ty_dQbvM" class="social-link" target="_blank" rel="noopener noreferrer">▶️ YouTube</a><a href="https://www.facebook.com/share/1CawaEbV9x/" class="social-link" target="_blank" rel="noopener noreferrer">📘 Facebook</a></div><p>📧 <a href="mailto:emanuelavina09@gmail.com">emanuelavina09@gmail.com</a></p><p>💬 <a href="https://wa.me/5213521459225?text=Hola%2C%20vi%20tu%20sitio%20web%20y%20me%20interesa%20agendar%20una%20cita" target="_blank" style="color:#25D366; font-weight:600;">WhatsApp: 5213521459225</a></p><p style="margin-top:1.5rem;">📅 <strong>Formas de agendar:</strong> Escríbeme por WhatsApp o usa el formulario. Respondo en menos de 24 horas.</p></div></div></div></section>
-    <footer><p>© 2026 Emmanuel Ávina - Psicólogo. Todos los derechos reservados.</p><p>Acompañamiento psicológico profesional | Terapia presencial y en línea</p></footer>
+    <header>
+        <nav>
+            <div class="logo">Emmanuel <span>Aviña</span></div>
+            <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+            <div class="nav-links" id="navLinks">
+                <a href="#inicio">Inicio</a>
+                <a href="#servicios">Consultas y servicios</a>
+                <a href="#about">Sobre mí</a>
+                <a href="#contacto">Contacto</a>
+            </div>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <h1>🧠 Emmanuel Aviña</h1>
+        <p>Acompañamiento emocional para tu bienestar psicológico.</p>
+        <div class="hero-buttons">
+            <a href="https://wa.me/5213521133054?text=Hola%2C%20quiero%20agendar%20una%20consulta" class="btn-whatsapp" target="_blank">
+                📅 Agendar consulta por WhatsApp
+            </a>
+            <a href="#servicios" class="btn-secondary">
+                Ver consultas y servicios →
+            </a>
+        </div>
+    </section>
+
+    <section id="servicios" class="servicios">
+        <div class="container">
+            <h2>Consultas y servicios</h2>
+            <div class="servicios-grid">
+                <div class="servicio-card">
+                    <div class="icon">🌿</div>
+                    <h3>Acompañamiento emocional</h3>
+                    <p>Espacio de escucha y orientación para trabajar emociones, pensamientos y situaciones que afectan tu bienestar psicológico.</p>
+                </div>
+                <div class="servicio-card">
+                    <div class="icon">🧩</div>
+                    <h3>Ansiedad y estrés</h3>
+                    <p>Acompañamiento para identificar factores que influyen en el malestar emocional y desarrollar estrategias para afrontarlos.</p>
+                </div>
+                <div class="servicio-card">
+                    <div class="icon">💬</div>
+                    <h3>Problemas de pareja</h3>
+                    <p>Orientación individual para comprender dificultades afectivas, comunicación, límites, toma de decisiones y bienestar personal.</p>
+                </div>
+                <div class="servicio-card">
+                    <div class="icon">🌱</div>
+                    <h3>Adolescentes</h3>
+                    <p>Atención psicológica para adolescentes que atraviesan cambios emocionales, personales, familiares o escolares.</p>
+                </div>
+                <div class="servicio-card">
+                    <div class="icon">🧠</div>
+                    <h3>Adultos</h3>
+                    <p>Consulta psicológica para adultos que buscan acompañamiento, claridad y herramientas para afrontar distintas situaciones de vida.</p>
+                </div>
+                <div class="servicio-card">
+                    <div class="icon">📘</div>
+                    <h3>Orientación psicológica</h3>
+                    <p>Acompañamiento basado en análisis, reflexión y estrategias enfocadas en el bienestar psicológico y la toma de decisiones.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <h2>Sobre Emmanuel Aviña</h2>
+                <p>Soy psicólogo con formación en psicoterapia analítico conductual y terapias contextuales.</p>
+                <p style="margin-top: 1rem;">Atiendo solo adolescentes y adultos.</p>
+                <p style="margin-top: 1rem;">Mi enfoque es brindar un acompañamiento profesional, cercano y respetuoso para apoyar el bienestar psicológico de cada persona.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonios">
+        <div class="container">
+            <h2>⭐ Espacio de atención</h2>
+            <div class="testimonio-card">
+                <p>"Un espacio de acompañamiento emocional enfocado en el bienestar psicológico, la escucha y el trabajo personal."</p>
+                <div class="author">— Emmanuel Aviña</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="contacto">
+        <div class="container">
+            <h2>📱 Contacto</h2>
+            
+            <div id="formStatus"></div>
+
+            <div class="contacto-grid">
+                <div>
+                    <h3 style="margin-bottom: 1rem;">Envíame un mensaje</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="nombre">Nombre completo</label>
+                            <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Correo electrónico</label>
+                            <input type="email" id="email" name="email" required placeholder="tu@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="telefono">Teléfono (opcional)</label>
+                            <input type="tel" id="telefono" name="telefono" placeholder="Tu número de contacto">
+                        </div>
+                        <div class="form-group">
+                            <label for="mensaje">Mensaje</label>
+                            <textarea id="mensaje" name="mensaje" required placeholder="¿En qué puedo apoyarte?"></textarea>
+                        </div>
+                        <button type="submit" id="submitBtn" class="btn-enviar">Enviar mensaje</button>
+                    </form>
+                </div>
+                
+                <div class="contacto-info">
+                    <h3 style="margin-bottom: 1rem;">Conéctate conmigo</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-link" id="fbLink">📘 Facebook</a>
+                        <a href="#" class="social-link" id="igLink">📷 Instagram</a>
+                        <a href="#" class="social-link" id="inLink">🔗 LinkedIn</a>
+                        <a href="#" class="social-link" id="xLink">𝕏 X (Twitter)</a>
+                    </div>
+                    <p>📧 <a href="mailto:cp.ybhr.fiscal@gmail.com">cp.ybhr.fiscal@gmail.com</a></p>
+                    <p>💬 <a href="https://wa.me/5213521133054?text=Hola%2C%20vi%20tu%20sitio%20web%20y%20me%20interesa%20agendar%20una%20consulta" target="_blank" style="color: #25D366; font-weight: 600;">WhatsApp: Enviar mensaje directo</a></p>
+                    <p style="margin-top: 1.5rem;">📅 <strong>Agendar consulta:</strong> Escríbeme por WhatsApp y coordinamos un horario.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Emmanuel Aviña. Todos los derechos reservados.</p>
+        <p>Acompañamiento emocional para tu bienestar psicológico.</p>
+    </footer>
+
     <script>
-        function toggleMenu() { document.getElementById('navLinks').classList.toggle('active'); }
-        document.querySelectorAll('.nav-links a').forEach(link => { link.addEventListener('click', () => { document.getElementById('navLinks').classList.remove('active'); }); });
+        // Mobile menu toggle
+        function toggleMenu() {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('active');
+        }
+
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('navLinks').classList.remove('active');
+            });
+        });
+
+        // Formspree AJAX submission
         const form = document.getElementById('contactForm');
         const submitBtn = document.getElementById('submitBtn');
         const formStatus = document.getElementById('formStatus');
+
         form.addEventListener('submit', async (e) => {
             e.preventDefault();
+            
             submitBtn.disabled = true;
             submitBtn.textContent = 'Enviando...';
             formStatus.innerHTML = '';
+            
             const formData = new FormData(form);
+            
             try {
-                const response = await fetch('https://formsubmit.co/ajax/emanuelavina09@gmail.com', { method: 'POST', body: formData, headers: { 'Accept': 'application/json' } });
-                if (response.ok) { formStatus.innerHTML = '<div class="fs-message fs-success">✅ ¡Mensaje enviado! Te responderé a la brevedad.</div>'; form.reset(); }
-                else { formStatus.innerHTML = '<div class="fs-message fs-error">❌ Hubo un error. Por favor, intenta de nuevo o escríbeme directamente a WhatsApp.</div>'; }
-            } catch (error) { formStatus.innerHTML = '<div class="fs-message fs-error">❌ Error de conexión. Por favor, verifica tu internet o escríbeme por WhatsApp.</div>'; }
-            finally { submitBtn.disabled = false; submitBtn.textContent = 'Enviar mensaje'; setTimeout(() => { const msg = document.querySelector('.fs-success'); if (msg) msg.style.display = 'none'; }, 5000); }
+                const response = await fetch('https://formspree.io/f/xreonwgj', {
+                    method: 'POST',
+                    body: formData,
+                    headers: {
+                        'Accept': 'application/json'
+                    }
+                });
+                
+                if (response.ok) {
+                    formStatus.innerHTML = '<div class="fs-message fs-success">✅ ¡Mensaje enviado! Te responderé a la brevedad.</div>';
+                    form.reset();
+                } else {
+                    formStatus.innerHTML = '<div class="fs-message fs-error">❌ Hubo un error. Por favor, intenta de nuevo o escríbeme directamente a WhatsApp.</div>';
+                }
+            } catch (error) {
+                formStatus.innerHTML = '<div class="fs-message fs-error">❌ Error de conexión. Por favor, verifica tu internet o escríbeme por WhatsApp.</div>';
+            } finally {
+                submitBtn.disabled = false;
+                submitBtn.textContent = 'Enviar mensaje';
+                
+                setTimeout(() => {
+                    const msg = document.querySelector('.fs-success');
+                    if (msg) msg.style.display = 'none';
+                }, 5000);
+            }
+        });
+
+        // Social media placeholders
+        document.getElementById('fbLink')?.addEventListener('click', (e) => {
+            e.preventDefault();
+            alert('Próximamente: Mi página de Facebook');
+        });
+        document.getElementById('igLink')?.addEventListener('click', (e) => {
+            e.preventDefault();
+            alert('Próximamente: Mi perfil de Instagram');
+        });
+        document.getElementById('inLink')?.addEventListener('click', (e) => {
+            e.preventDefault();
+            alert('Próximamente: Mi perfil de LinkedIn');
+        });
+        document.getElementById('xLink')?.addEventListener('click', (e) => {
+            e.preventDefault();
+            alert('Próximamente: Mi perfil de X');
         });
     </script>
 </body>
